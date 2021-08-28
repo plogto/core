@@ -43,6 +43,9 @@ autobind: []
 models:
   User:
     model: github.com/imattrose/note-core/graph/model.User
+    fields:
+      connectionStatus:
+        resolver: true
   Post:
     model: github.com/imattrose/note-core/graph/model.Post
     fields:
