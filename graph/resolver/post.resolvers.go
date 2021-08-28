@@ -6,8 +6,8 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/note-core/graph/generated"
-	"github.com/imattrose/note-core/graph/model"
+	"github.com/imattrose/poster-core/graph/generated"
+	"github.com/imattrose/poster-core/graph/model"
 )
 
 func (r *mutationResolver) AddPost(ctx context.Context, input model.AddPostInput) (*model.Post, error) {

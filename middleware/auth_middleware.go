@@ -8,8 +8,8 @@ import (
 
 	"github.com/dgrijalva/jwt-go"
 	"github.com/dgrijalva/jwt-go/request"
-	"github.com/imattrose/note-core/database"
-	"github.com/imattrose/note-core/graph/model"
+	"github.com/imattrose/poster-core/database"
+	"github.com/imattrose/poster-core/graph/model"
 	"github.com/pkg/errors"
 )
 

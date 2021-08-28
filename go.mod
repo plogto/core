@@ -1,4 +1,4 @@
-module github.com/imattrose/note-core
+module github.com/imattrose/poster-core
 
 go 1.16
 

@@ -6,7 +6,7 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/note-core/graph/model"
+	"github.com/imattrose/poster-core/graph/model"
 )
 
 func (r *mutationResolver) Register(ctx context.Context, input model.RegisterInput) (*model.AuthResponse, error) {

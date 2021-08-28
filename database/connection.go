@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/imattrose/note-core/graph/model"
-	"github.com/imattrose/note-core/util"
+	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/poster-core/util"
 	"github.com/go-pg/pg"
 )
 
