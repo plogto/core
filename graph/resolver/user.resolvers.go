@@ -6,8 +6,8 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/note-core/graph/generated"
-	"github.com/imattrose/note-core/graph/model"
+	"github.com/imattrose/poster-core/graph/generated"
+	"github.com/imattrose/poster-core/graph/model"
 )
 
 func (r *queryResolver) GetUserInfo(ctx context.Context) (*model.User, error) {

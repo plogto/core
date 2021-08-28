@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/imattrose/note-core/config"
-	"github.com/imattrose/note-core/graph/model"
-	"github.com/imattrose/note-core/middleware"
+	"github.com/imattrose/poster-core/config"
+	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/poster-core/middleware"
 )
 
 func (s *Service) AddPost(ctx context.Context, input model.AddPostInput) (*model.Post, error) {
