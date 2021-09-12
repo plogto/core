@@ -68,3 +68,6 @@ models:
         resolver: true
   Tag:
     model: github.com/imattrose/poster-core/graph/model.Tag
+    fields:
+      count:
+        resolver: true
