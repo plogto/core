@@ -3,7 +3,7 @@ package database
 import (
 	"fmt"
 
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/graph/model"
 	"github.com/go-pg/pg"
 )
 

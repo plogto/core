@@ -6,8 +6,8 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/poster-core/graph/generated"
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/graph/generated"
+	"github.com/imattrose/plog-core/graph/model"
 )
 
 func (r *queryResolver) GetTagByTagName(ctx context.Context, tagName string) (*model.Tag, error) {

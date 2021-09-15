@@ -1,4 +1,4 @@
-module github.com/imattrose/poster-core
+module github.com/imattrose/plog-core
 
 go 1.16
 

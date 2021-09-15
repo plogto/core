@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/imattrose/poster-core/graph/model"
-	"github.com/imattrose/poster-core/util"
+	"github.com/imattrose/plog-core/graph/model"
+	"github.com/imattrose/plog-core/util"
 	"github.com/go-pg/pg"
 )
 

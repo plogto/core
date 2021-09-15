@@ -6,8 +6,8 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/poster-core/graph/generated"
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/graph/generated"
+	"github.com/imattrose/plog-core/graph/model"
 )
 
 func (r *connectionResolver) Following(ctx context.Context, obj *model.Connection) (*model.User, error) {

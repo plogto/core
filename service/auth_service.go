@@ -5,8 +5,8 @@ import (
 	"errors"
 	"log"
 
-	"github.com/imattrose/poster-core/graph/model"
-	"github.com/imattrose/poster-core/util"
+	"github.com/imattrose/plog-core/graph/model"
+	"github.com/imattrose/plog-core/util"
 )
 
 func (s *Service) Login(ctx context.Context, input model.LoginInput) (*model.AuthResponse, error) {
