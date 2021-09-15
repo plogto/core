@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/graph/model"
 )
 
 func (s *Service) Search(ctx context.Context, expression string) (*model.Search, error) {

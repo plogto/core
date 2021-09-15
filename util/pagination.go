@@ -1,7 +1,7 @@
 package util
 
 import (
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/graph/model"
 )
 
 type GetPaginationParams struct {

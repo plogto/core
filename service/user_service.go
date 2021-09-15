@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/imattrose/poster-core/graph/model"
-	"github.com/imattrose/poster-core/middleware"
+	"github.com/imattrose/plog-core/graph/model"
+	"github.com/imattrose/plog-core/middleware"
 )
 
 func (s *Service) GetUserInfo(ctx context.Context) (*model.User, error) {

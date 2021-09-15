@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/imattrose/poster-core/database"
-	"github.com/imattrose/poster-core/graph/model"
+	"github.com/imattrose/plog-core/database"
+	"github.com/imattrose/plog-core/graph/model"
 )
 
 type Service struct {

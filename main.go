@@ -11,11 +11,11 @@ import (
 	"github.com/joho/godotenv"
 	"github.com/rs/cors"
 
-	"github.com/imattrose/poster-core/database"
-	"github.com/imattrose/poster-core/graph/generated"
-	graph "github.com/imattrose/poster-core/graph/resolver"
-	customMiddleware "github.com/imattrose/poster-core/middleware"
-	"github.com/imattrose/poster-core/service"
+	"github.com/imattrose/plog-core/database"
+	"github.com/imattrose/plog-core/graph/generated"
+	graph "github.com/imattrose/plog-core/graph/resolver"
+	customMiddleware "github.com/imattrose/plog-core/middleware"
+	"github.com/imattrose/plog-core/service"
 )
 
 const defaultPort = "8080"
