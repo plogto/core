@@ -5,7 +5,7 @@ import (
 
 	"github.com/imattrose/plog-core/graph/model"
 	"github.com/imattrose/plog-core/util"
-	"github.com/go-pg/pg"
+	"github.com/go-pg/pg/v10"
 )
 
 type Post struct {
