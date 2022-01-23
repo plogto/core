@@ -18,13 +18,13 @@ import (
 	"github.com/joho/godotenv"
 	"github.com/rs/cors"
 
-	"github.com/imattrose/plog-core/config"
-	"github.com/imattrose/plog-core/database"
-	"github.com/imattrose/plog-core/graph/generated"
-	graph "github.com/imattrose/plog-core/graph/resolver"
-	customMiddleware "github.com/imattrose/plog-core/middleware"
-	"github.com/imattrose/plog-core/service"
-	"github.com/imattrose/plog-core/util"
+	"github.com/plogto/core/config"
+	"github.com/plogto/core/database"
+	"github.com/plogto/core/graph/generated"
+	graph "github.com/plogto/core/graph/resolver"
+	customMiddleware "github.com/plogto/core/middleware"
+	"github.com/plogto/core/service"
+	"github.com/plogto/core/util"
 )
 
 const defaultPort = "8080"
