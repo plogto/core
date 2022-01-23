@@ -7,8 +7,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/imattrose/plog-core/graph/generated"
-	"github.com/imattrose/plog-core/graph/model"
+	"github.com/plogto/core/graph/generated"
+	"github.com/plogto/core/graph/model"
 )
 
 func (r *mutationResolver) Test(ctx context.Context, input model.TestInput) (*model.Test, error) {

@@ -4,10 +4,10 @@ import (
 	"context"
 	"errors"
 
-	"github.com/imattrose/plog-core/config"
-	"github.com/imattrose/plog-core/database"
-	"github.com/imattrose/plog-core/graph/model"
-	"github.com/imattrose/plog-core/middleware"
+	"github.com/plogto/core/config"
+	"github.com/plogto/core/database"
+	"github.com/plogto/core/graph/model"
+	"github.com/plogto/core/middleware"
 )
 
 func (s *Service) FollowUser(ctx context.Context, userID string) (*model.Connection, error) {

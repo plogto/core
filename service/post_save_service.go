@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/imattrose/plog-core/config"
-	"github.com/imattrose/plog-core/graph/model"
-	"github.com/imattrose/plog-core/middleware"
+	"github.com/plogto/core/config"
+	"github.com/plogto/core/graph/model"
+	"github.com/plogto/core/middleware"
 )
 
 func (s *Service) SavePost(ctx context.Context, postID string) (*model.PostSave, error) {

@@ -6,8 +6,8 @@ package graph
 import (
 	"context"
 
-	"github.com/imattrose/plog-core/graph/generated"
-	"github.com/imattrose/plog-core/graph/model"
+	"github.com/plogto/core/graph/generated"
+	"github.com/plogto/core/graph/model"
 )
 
 func (r *commentLikeResolver) User(ctx context.Context, obj *model.CommentLike) (*model.User, error) {
