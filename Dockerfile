@@ -2,8 +2,6 @@ FROM golang:1.17-alpine AS build
 
 LABEL maintainer="Matt Rose <mattroseinbox@gmail.com>"
 
-ENV HTTPS_PROXY=http://fodev.org:8118
-
 WORKDIR /app
 
 COPY . ./

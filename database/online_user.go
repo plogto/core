@@ -1,8 +1,8 @@
 package database
 
 import (
-	"github.com/imattrose/plog-core/graph/model"
 	"github.com/go-pg/pg/v10"
+	"github.com/plogto/core/graph/model"
 )
 
 type OnlineUser struct {

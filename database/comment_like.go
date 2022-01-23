@@ -3,9 +3,9 @@ package database
 import (
 	"time"
 
-	"github.com/imattrose/plog-core/graph/model"
-	"github.com/imattrose/plog-core/util"
 	"github.com/go-pg/pg/v10"
+	"github.com/plogto/core/graph/model"
+	"github.com/plogto/core/util"
 )
 
 type CommentLike struct {
